@@ -1,5 +1,7 @@
 # Parametric print parts
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Generate OpenSCAD source and JSON design recipes from twelve configurable part families.
 
 
